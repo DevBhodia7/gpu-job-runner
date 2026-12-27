@@ -1,0 +1,8 @@
+jobs/
+logs/
+data/
+runs/
+*.pt
+*.pth
+.env
+__pycache__/
