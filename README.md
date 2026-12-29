@@ -1,5 +1,7 @@
 # Agent-Operated GPU Job Runner
 
+[![Tests](https://github.com/DevBhodia7/gpu-job-runner/actions/workflows/tests.yml/badge.svg)](https://github.com/DevBhodia7/gpu-job-runner/actions/workflows/tests.yml)
+
 A small Python job queue that lets an AI agent start and log model-training runs on my own GPU without me at the keyboard.
 
 I start the runner once. The agent then queues training scripts, the runner works through them one at a time, and the agent reads the logs to decide what to do next.
