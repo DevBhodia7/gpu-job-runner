@@ -15,7 +15,7 @@ flowchart LR
 
 ## Start it
 
-You need Python 3.9 or later. The runner uses only the standard library. The smoke test and your training scripts need [PyTorch](https://pytorch.org/get-started/locally/) with CUDA.
+You need Python 3.12 or later. The runner uses only the standard library. The smoke test and your training scripts need [PyTorch](https://pytorch.org/get-started/locally/) with CUDA.
 
     git clone https://github.com/DevBhodia7/gpu-job-runner
     cd gpu-job-runner
